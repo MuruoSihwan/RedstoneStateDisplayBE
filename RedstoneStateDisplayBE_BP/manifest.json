@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "红石状态显示_BP",
+		"description": "红石状态显示(Redstone State Display)核心组件，可实时展示红石线能量、中继器延迟、比较器模式等红石信息。\n兼容模式支持独立运行；默认模式需搭配配套资源包使用。",
+		"uuid": "9daa98d2-47fb-4477-828a-14b58ae3bca4",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 26, 30]
+	},
+	"modules": [
+		{
+			"type": "script",
+			"language": "javascript",
+			"entry": "scripts/main.js",
+			"uuid": "fde74d1f-3fdf-46a4-882c-010e696f2e97",
+			"version": [1, 0, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.8.0"
+		}
+	],
+	"subpacks": [
+		{
+			"folder_name": "vanilla_text",
+			"name": "兼容模式\nCompatibility Mode",
+			"memory_tier": 1
+		},
+		{
+			"folder_name": "glyph",
+			"name": "默认模式（需搭配资源包）\nDefault Mode (requires resource pack)",
+			"memory_tier": 2
+		}
+	],
+	"metadata": {
+		"authors": ["慕椤肆桓（Muruo_Sihwan）"],
+		"product_type": "addon",
+                "license": "CC BY-NC-SA 4.0"
+	}
+}
