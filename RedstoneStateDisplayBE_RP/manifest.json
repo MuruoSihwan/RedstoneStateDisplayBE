@@ -1,0 +1,22 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "红石状态显示_RP",
+		"description": "红石状态显示(Redstone State Display)配套资源包，提供默认模式专用状态图案，风格贴近原版，同时提供绊线、红石线纹理示例。",
+		"uuid": "3d6c43cd-8036-4c8c-be44-48972fc49931",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 26, 30]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "9dcb9627-8290-488f-a331-fb95bd0c8552",
+			"version": [1, 0, 0]
+		}
+	],
+	"metadata": {
+		"authors": ["慕椤肆桓（Muruo_Sihwan）"],
+		"product_type": "addon",
+                "license": "CC BY-NC-SA 4.0"
+	}
+}
